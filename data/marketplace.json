@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:30:00+08:00",
+  "updatedAt": "2026-11-29T23:30:00+08:00",
   "currency": "SGD",
   "windowHours": 6,
   "items": [
@@ -9,10 +9,10 @@
       "channel": "mesos-market",
       "direction": "buy",
       "unit": "per billion",
-      "current": 2.1285714286,
-      "previous": 2.1166666667,
-      "forecast": 2.1404761905,
-      "trend": "strengthening",
+      "current": 2.1,
+      "previous": 2.1285714286,
+      "forecast": 2.0714285714,
+      "trend": "softening",
       "points": [
         [
           "08-08 04:19",
@@ -461,6 +461,10 @@
         [
           "11-28 23:30",
           2.1285714286
+        ],
+        [
+          "11-29 23:30",
+          2.1
         ]
       ]
     },
@@ -470,9 +474,9 @@
       "channel": "junk-0-to-18-star-equipments",
       "direction": "sell",
       "unit": "each",
-      "current": 17.5,
-      "previous": 20.4,
-      "forecast": 14.6,
+      "current": 16.5,
+      "previous": 17.5,
+      "forecast": 15.5,
       "trend": "softening",
       "points": [
         [
@@ -910,6 +914,10 @@
         [
           "11-28 23:30",
           17.5
+        ],
+        [
+          "11-29 23:30",
+          16.5
         ]
       ]
     },
@@ -1346,6 +1354,10 @@
         ],
         [
           "11-28 23:30",
+          120
+        ],
+        [
+          "11-29 23:30",
           120
         ]
       ]
@@ -1808,6 +1820,10 @@
         [
           "11-28 23:30",
           6
+        ],
+        [
+          "11-29 23:30",
+          6
         ]
       ]
     },
@@ -2264,6 +2280,10 @@
         ],
         [
           "11-28 23:30",
+          105
+        ],
+        [
+          "11-29 23:30",
           105
         ]
       ]
