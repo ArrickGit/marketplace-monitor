@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:30:00+08:00",
+  "updatedAt": "2026-12-24T23:30:00+08:00",
   "currency": "SGD",
   "windowHours": 6,
   "items": [
@@ -557,6 +557,10 @@
         [
           "12-23 23:30",
           2.2
+        ],
+        [
+          "12-24 23:30",
+          2.2
         ]
       ]
     },
@@ -566,10 +570,10 @@
       "channel": "junk-0-to-18-star-equipments",
       "direction": "sell",
       "unit": "each",
-      "current": 15,
+      "current": 18,
       "previous": 15,
-      "forecast": 15,
-      "trend": "stable",
+      "forecast": 21,
+      "trend": "strengthening",
       "points": [
         [
           "08-08 02:21",
@@ -1102,6 +1106,10 @@
         [
           "12-23 23:30",
           15
+        ],
+        [
+          "12-24 23:30",
+          18
         ]
       ]
     },
@@ -1634,6 +1642,10 @@
         ],
         [
           "12-23 23:30",
+          120
+        ],
+        [
+          "12-24 23:30",
           120
         ]
       ]
@@ -2192,6 +2204,10 @@
         [
           "12-23 23:30",
           6
+        ],
+        [
+          "12-24 23:30",
+          6
         ]
       ]
     },
@@ -2201,10 +2217,10 @@
       "channel": "gacha-apple",
       "direction": "sell",
       "unit": "each",
-      "current": 105,
+      "current": 98.75,
       "previous": 105,
-      "forecast": 105,
-      "trend": "stable",
+      "forecast": 92.5,
+      "trend": "softening",
       "points": [
         [
           "08-08 07:12",
@@ -2745,6 +2761,10 @@
         [
           "12-23 23:30",
           105
+        ],
+        [
+          "12-24 23:30",
+          98.75
         ]
       ]
     }
