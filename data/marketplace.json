@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:30:00+08:00",
+  "updatedAt": "2026-12-25T23:30:00+08:00",
   "currency": "SGD",
   "windowHours": 6,
   "items": [
@@ -9,10 +9,10 @@
       "channel": "mesos-market",
       "direction": "buy",
       "unit": "per billion",
-      "current": 2.2,
+      "current": 2.1,
       "previous": 2.2,
-      "forecast": 2.2,
-      "trend": "stable",
+      "forecast": 2,
+      "trend": "softening",
       "points": [
         [
           "08-08 04:19",
@@ -561,6 +561,10 @@
         [
           "12-24 23:30",
           2.2
+        ],
+        [
+          "12-25 23:30",
+          2.1
         ]
       ]
     },
@@ -571,9 +575,9 @@
       "direction": "sell",
       "unit": "each",
       "current": 18,
-      "previous": 15,
-      "forecast": 21,
-      "trend": "strengthening",
+      "previous": 18,
+      "forecast": 18,
+      "trend": "stable",
       "points": [
         [
           "08-08 02:21",
@@ -1109,6 +1113,10 @@
         ],
         [
           "12-24 23:30",
+          18
+        ],
+        [
+          "12-25 23:30",
           18
         ]
       ]
@@ -1646,6 +1654,10 @@
         ],
         [
           "12-24 23:30",
+          120
+        ],
+        [
+          "12-25 23:30",
           120
         ]
       ]
@@ -2208,6 +2220,10 @@
         [
           "12-24 23:30",
           6
+        ],
+        [
+          "12-25 23:30",
+          6
         ]
       ]
     },
@@ -2218,9 +2234,9 @@
       "direction": "sell",
       "unit": "each",
       "current": 98.75,
-      "previous": 105,
-      "forecast": 92.5,
-      "trend": "softening",
+      "previous": 98.75,
+      "forecast": 98.75,
+      "trend": "stable",
       "points": [
         [
           "08-08 07:12",
@@ -2764,6 +2780,10 @@
         ],
         [
           "12-24 23:30",
+          98.75
+        ],
+        [
+          "12-25 23:30",
           98.75
         ]
       ]
