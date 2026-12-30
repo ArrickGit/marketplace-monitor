@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:30:35+08:00",
+  "updatedAt": "2026-12-30T23:30:00+08:00",
   "currency": "SGD",
   "windowHours": 6,
   "items": [
@@ -9,10 +9,10 @@
       "channel": "mesos-market",
       "direction": "buy",
       "unit": "per billion",
-      "current": 2.1,
+      "current": 2,
       "previous": 2.1,
-      "forecast": 2.1,
-      "trend": "stable",
+      "forecast": 1.9,
+      "trend": "softening",
       "points": [
         [
           "08-08 04:19",
@@ -581,6 +581,10 @@
         [
           "12-29 23:30",
           2.1
+        ],
+        [
+          "12-30 23:30",
+          2
         ]
       ]
     },
@@ -590,9 +594,9 @@
       "channel": "junk-0-to-18-star-equipments",
       "direction": "sell",
       "unit": "each",
-      "current": 16.666666666666668,
-      "previous": 16.857142857142858,
-      "forecast": 16.476190476190478,
+      "current": 16.333333333333332,
+      "previous": 16.666666666666668,
+      "forecast": 16,
       "trend": "softening",
       "points": [
         [
@@ -1150,6 +1154,10 @@
         [
           "12-29 23:30",
           16.666666666666668
+        ],
+        [
+          "12-30 23:30",
+          16.333333333333332
         ]
       ]
     },
@@ -1706,6 +1714,10 @@
         ],
         [
           "12-29 23:30",
+          120
+        ],
+        [
+          "12-30 23:30",
           120
         ]
       ]
@@ -2288,6 +2300,10 @@
         [
           "12-29 23:30",
           6
+        ],
+        [
+          "12-30 23:30",
+          6
         ]
       ]
     },
@@ -2297,10 +2313,10 @@
       "channel": "gacha-apple",
       "direction": "sell",
       "unit": "each",
-      "current": 98.75,
-      "previous": 100,
-      "forecast": 97.5,
-      "trend": "softening",
+      "current": 100,
+      "previous": 98.75,
+      "forecast": 101.25,
+      "trend": "rising",
       "points": [
         [
           "08-08 07:12",
@@ -2865,6 +2881,10 @@
         [
           "12-29 23:30",
           98.75
+        ],
+        [
+          "12-30 23:30",
+          100
         ]
       ]
     }
