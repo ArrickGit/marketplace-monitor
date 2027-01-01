@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:30:00+08:00",
+  "updatedAt": "2027-01-01T23:30:00+08:00",
   "currency": "SGD",
   "windowHours": 6,
   "items": [
@@ -10,9 +10,9 @@
       "direction": "buy",
       "unit": "per billion",
       "current": 2,
-      "previous": 2.1,
-      "forecast": 1.9,
-      "trend": "softening",
+      "previous": 2,
+      "forecast": 2,
+      "trend": "stable",
       "points": [
         [
           "08-08 04:19",
@@ -589,6 +589,10 @@
         [
           "12-31 23:30",
           2
+        ],
+        [
+          "01-01 23:30",
+          2
         ]
       ]
     },
@@ -598,8 +602,8 @@
       "channel": "junk-0-to-18-star-equipments",
       "direction": "sell",
       "unit": "each",
-      "current": 16.333333333333332,
-      "previous": 16.666666666666668,
+      "current": 16.166666666666668,
+      "previous": 16.333333333333332,
       "forecast": 16,
       "trend": "softening",
       "points": [
@@ -1166,6 +1170,10 @@
         [
           "12-31 23:30",
           16.333333333333332
+        ],
+        [
+          "01-01 23:30",
+          16.166666666666668
         ]
       ]
     },
@@ -1730,6 +1738,10 @@
         ],
         [
           "12-31 23:30",
+          120
+        ],
+        [
+          "01-01 23:30",
           120
         ]
       ]
@@ -2320,6 +2332,10 @@
         [
           "12-31 23:30",
           6
+        ],
+        [
+          "01-01 23:30",
+          6
         ]
       ]
     },
@@ -2330,9 +2346,9 @@
       "direction": "sell",
       "unit": "each",
       "current": 100,
-      "previous": 98.75,
-      "forecast": 101.25,
-      "trend": "rising",
+      "previous": 100,
+      "forecast": 100,
+      "trend": "stable",
       "points": [
         [
           "08-08 07:12",
@@ -2904,6 +2920,10 @@
         ],
         [
           "12-31 23:30",
+          100
+        ],
+        [
+          "01-01 23:30",
           100
         ]
       ]
